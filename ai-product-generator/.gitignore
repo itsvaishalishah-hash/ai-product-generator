@@ -1,0 +1,10 @@
+# Ignore the virtual environment (too big, wrong OS)
+venv/
+.venv/
+
+# Ignore the secrets file (SECURITY CRITICAL)
+.streamlit/secrets.toml
+
+# Ignore compiled python files (junk)
+__pycache__/
+*.pyc
